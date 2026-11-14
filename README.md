@@ -1,6 +1,6 @@
 # liuyuyuan
 
-> Famling / 留屿园 — name reservation for the Famling companion platform.
+> Famling / **留屿园** — primary Chinese brand.
 
 This repository reserves the `liuyuyuan` name while the Famling project is being built.
 
