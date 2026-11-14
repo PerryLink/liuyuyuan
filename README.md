@@ -1,10 +1,10 @@
 # liuyuyuan
 
-> Famling / **留屿园** — primary Chinese brand.
+> Name reservation. Canonical project: **Famling / 留屿园**.
 
-This repository reserves the `liuyuyuan` name while the Famling project is being built.
+This repository/package only reserves the `liuyuyuan` name. Everything points to:
 
-- Main project: https://github.com/PerryLink/famling
-- npm: `liuyuyuan`
-- Status: name reserved, 2026-11-14
-- License: MIT
+- https://github.com/PerryLink/famling
+- https://www.npmjs.com/package/famling
+
+Status: name reserved, 2026-11-14. License: MIT.
